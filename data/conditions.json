@@ -1,20 +1,11 @@
 {
-  "timestamp": "2026-12-03T10:00:37.978Z",
+  "timestamp": "2026-12-03T11:00:34.814Z",
   "weather": {
     "shelbyTownship": {
       "name": "Shelby Township",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1796292000000,
-          "temp": 37,
-          "snowfall": 0,
-          "snowAmount": "",
-          "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy. Low around 37, with temperatures rising to around 39 overnight. South southwest wind around 7 mph."
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "timestamp": 1796295600000,
           "temp": 57,
           "snowfall": 3,
@@ -23,13 +14,13 @@
           "detailedForecast": "Mostly cloudy. High near 57, with temperatures falling to around 54 in the afternoon. Southwest wind 3 to 9 mph, with gusts as high as 18 mph."
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "timestamp": 1796338800000,
           "temp": 41,
           "snowfall": 17,
           "snowAmount": "",
           "shortForecast": "Slight Chance Light Rain",
-          "detailedForecast": "A slight chance of rain between 7pm and 1am. Cloudy. Low around 41, with temperatures rising to around 43 overnight. East northeast wind 0 to 5 mph."
+          "detailedForecast": "A slight chance of rain between 7pm and 1am. Cloudy. Low around 41, with temperatures rising to around 43 overnight. East northeast wind 0 to 5 mph. Chance of precipitation is 20%."
         },
         {
           "name": "Friday",
@@ -38,7 +29,7 @@
           "snowfall": 100,
           "snowAmount": "",
           "shortForecast": "Light Rain",
-          "detailedForecast": "Rain after 9am. Cloudy, with a high near 57. Southeast wind 5 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+          "detailedForecast": "Rain after 9am. Cloudy. High near 57, with temperatures falling to around 54 in the afternoon. Southeast wind 5 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
         },
         {
           "name": "Friday Night",
@@ -56,7 +47,7 @@
           "snowfall": 7,
           "snowAmount": "",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy, with a high near 55."
+          "detailedForecast": "Mostly cloudy, with a high near 55. Northwest wind around 7 mph."
         },
         {
           "name": "Saturday Night",
@@ -129,6 +120,15 @@
           "snowAmount": "",
           "shortForecast": "Mostly Sunny",
           "detailedForecast": "Mostly sunny, with a high near 44."
+        },
+        {
+          "name": "Wednesday Night",
+          "timestamp": 1796857200000,
+          "temp": 28,
+          "snowfall": 8,
+          "snowAmount": "",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 28."
         }
       ]
     },
@@ -136,16 +136,7 @@
       "name": "Nubs Nob",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1796292000000,
-          "temp": 38,
-          "snowfall": 3,
-          "snowAmount": "",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 38, with temperatures rising to around 43 overnight. Southwest wind around 15 mph."
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "timestamp": 1796295600000,
           "temp": 49,
           "snowfall": 3,
@@ -154,7 +145,7 @@
           "detailedForecast": "Partly sunny. High near 49, with temperatures falling to around 44 in the afternoon. West wind 5 to 15 mph."
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "timestamp": 1796338800000,
           "temp": 32,
           "snowfall": 1,
@@ -169,7 +160,7 @@
           "snowfall": 88,
           "snowAmount": "",
           "shortForecast": "Mostly Cloudy then Light Rain",
-          "detailedForecast": "Rain after noon. Mostly cloudy, with a high near 48. East wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 90%."
+          "detailedForecast": "Rain after noon. Mostly cloudy. High near 48, with temperatures falling to around 46 in the afternoon. East wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 90%."
         },
         {
           "name": "Friday Night",
@@ -187,7 +178,7 @@
           "snowfall": 16,
           "snowAmount": "",
           "shortForecast": "Slight Chance Rain Showers then Mostly Cloudy",
-          "detailedForecast": "A slight chance of rain showers before 7am. Mostly cloudy, with a high near 45."
+          "detailedForecast": "A slight chance of rain showers before 7am. Mostly cloudy, with a high near 45. North wind around 10 mph. Chance of precipitation is 20%."
         },
         {
           "name": "Saturday Night",
@@ -260,6 +251,15 @@
           "snowAmount": "",
           "shortForecast": "Mostly Sunny",
           "detailedForecast": "Mostly sunny, with a high near 43."
+        },
+        {
+          "name": "Wednesday Night",
+          "timestamp": 1796857200000,
+          "temp": 30,
+          "snowfall": 2,
+          "snowAmount": "",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 30."
         }
       ]
     },
@@ -267,16 +267,7 @@
       "name": "Otsego Resort",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1796292000000,
-          "temp": 37,
-          "snowfall": 2,
-          "snowAmount": "",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 37, with temperatures rising to around 40 overnight. Southwest wind around 10 mph."
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "timestamp": 1796295600000,
           "temp": 50,
           "snowfall": 3,
@@ -285,7 +276,7 @@
           "detailedForecast": "Mostly cloudy. High near 50, with temperatures falling to around 44 in the afternoon. West wind 5 to 10 mph."
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "timestamp": 1796338800000,
           "temp": 33,
           "snowfall": 1,
@@ -300,7 +291,7 @@
           "snowfall": 88,
           "snowAmount": "",
           "shortForecast": "Light Rain",
-          "detailedForecast": "Rain after 11am. Mostly cloudy, with a high near 48. Southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 90%."
+          "detailedForecast": "Rain after 11am. Mostly cloudy. High near 48, with temperatures falling to around 46 in the afternoon. Southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 90%."
         },
         {
           "name": "Friday Night",
@@ -318,7 +309,7 @@
           "snowfall": 19,
           "snowAmount": "",
           "shortForecast": "Slight Chance Rain Showers then Mostly Cloudy",
-          "detailedForecast": "A slight chance of rain showers before 7am. Mostly cloudy, with a high near 46."
+          "detailedForecast": "A slight chance of rain showers before 7am. Mostly cloudy, with a high near 46. North wind 5 to 10 mph. Chance of precipitation is 20%."
         },
         {
           "name": "Saturday Night",
@@ -391,6 +382,15 @@
           "snowAmount": "",
           "shortForecast": "Mostly Sunny",
           "detailedForecast": "Mostly sunny, with a high near 42."
+        },
+        {
+          "name": "Wednesday Night",
+          "timestamp": 1796857200000,
+          "temp": 27,
+          "snowfall": 3,
+          "snowAmount": "",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 27."
         }
       ]
     }
