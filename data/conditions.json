@@ -1,18 +1,9 @@
 {
-  "timestamp": "2026-12-09T22:00:28.866Z",
+  "timestamp": "2026-12-09T23:00:42.220Z",
   "weather": {
     "shelbyTownship": {
       "name": "Shelby Township",
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "timestamp": 1796850000000,
-          "temp": 45,
-          "snowfall": 0,
-          "snowAmount": "",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 45, with temperatures falling to around 41 in the afternoon. South wind around 7 mph."
-        },
         {
           "name": "Tonight",
           "timestamp": 1796857200000,
@@ -38,7 +29,7 @@
           "snowfall": 10,
           "snowAmount": "",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy, with a low around 32. West northwest wind 2 to 8 mph."
+          "detailedForecast": "Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. West northwest wind 2 to 8 mph."
         },
         {
           "name": "Friday",
@@ -56,7 +47,7 @@
           "snowfall": 0,
           "snowAmount": "",
           "shortForecast": "Mostly Clear",
-          "detailedForecast": "Mostly clear, with a low around 27."
+          "detailedForecast": "Mostly clear, with a low around 27. West southwest wind around 3 mph."
         },
         {
           "name": "Saturday",
@@ -129,21 +120,21 @@
           "snowAmount": "",
           "shortForecast": "Mostly Cloudy",
           "detailedForecast": "Mostly cloudy, with a low around 25."
+        },
+        {
+          "name": "Wednesday",
+          "timestamp": 1797418800000,
+          "temp": 38,
+          "snowfall": 11,
+          "snowAmount": "",
+          "shortForecast": "Partly Sunny",
+          "detailedForecast": "Partly sunny, with a high near 38."
         }
       ]
     },
     "nubsNob": {
       "name": "Nubs Nob",
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "timestamp": 1796850000000,
-          "temp": 46,
-          "snowfall": 0,
-          "snowAmount": "",
-          "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny. High near 46, with temperatures falling to around 42 in the afternoon. Southwest wind around 10 mph."
-        },
         {
           "name": "Tonight",
           "timestamp": 1796857200000,
@@ -169,7 +160,7 @@
           "snowfall": 18,
           "snowAmount": "",
           "shortForecast": "Slight Chance Snow Showers",
-          "detailedForecast": "A slight chance of rain showers before 11pm, then a slight chance of snow showers between 11pm and 1am, then a slight chance of rain and snow showers. Mostly cloudy, with a low around 30. Northwest wind around 10 mph. Chance of precipitation is 20%."
+          "detailedForecast": "A slight chance of rain showers before 11pm, then a slight chance of snow showers between 11pm and 1am, then a slight chance of rain and snow showers. Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. Northwest wind around 10 mph. Chance of precipitation is 20%."
         },
         {
           "name": "Friday",
@@ -187,7 +178,7 @@
           "snowfall": 0,
           "snowAmount": "",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 27."
+          "detailedForecast": "Partly cloudy, with a low around 27. South wind around 5 mph."
         },
         {
           "name": "Saturday",
@@ -260,21 +251,21 @@
           "snowAmount": "",
           "shortForecast": "Chance Snow Showers",
           "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 25."
+        },
+        {
+          "name": "Wednesday",
+          "timestamp": 1797418800000,
+          "temp": 33,
+          "snowfall": 27,
+          "snowAmount": "",
+          "shortForecast": "Chance Snow Showers",
+          "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 33."
         }
       ]
     },
     "otsegoResort": {
       "name": "Otsego Resort",
       "forecast": [
-        {
-          "name": "This Afternoon",
-          "timestamp": 1796850000000,
-          "temp": 45,
-          "snowfall": 0,
-          "snowAmount": "",
-          "shortForecast": "Sunny",
-          "detailedForecast": "Sunny. High near 45, with temperatures falling to around 40 in the afternoon. South wind around 10 mph."
-        },
         {
           "name": "Tonight",
           "timestamp": 1796857200000,
@@ -300,7 +291,7 @@
           "snowfall": 48,
           "snowAmount": "",
           "shortForecast": "Chance Snow Showers",
-          "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 28. Northwest wind around 5 mph. Chance of precipitation is 50%. Little or no snow accumulation expected."
+          "detailedForecast": "A chance of snow showers. Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. Northwest wind around 5 mph. Chance of precipitation is 50%. Little or no snow accumulation expected."
         },
         {
           "name": "Friday",
@@ -318,7 +309,7 @@
           "snowfall": 5,
           "snowAmount": "",
           "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy, with a low around 26."
+          "detailedForecast": "Partly cloudy, with a low around 26. Southwest wind 0 to 10 mph."
         },
         {
           "name": "Saturday",
@@ -391,6 +382,15 @@
           "snowAmount": "",
           "shortForecast": "Chance Snow Showers",
           "detailedForecast": "A chance of snow showers before 1am. Mostly cloudy, with a low around 23."
+        },
+        {
+          "name": "Wednesday",
+          "timestamp": 1797418800000,
+          "temp": 32,
+          "snowfall": 24,
+          "snowAmount": "",
+          "shortForecast": "Slight Chance Snow Showers",
+          "detailedForecast": "A slight chance of snow showers after 7am. Partly sunny, with a high near 32."
         }
       ]
     }
