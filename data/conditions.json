@@ -1,20 +1,11 @@
 {
-  "timestamp": "2026-12-19T11:00:25.804Z",
+  "timestamp": "2026-12-19T12:00:31.497Z",
   "weather": {
     "shelbyTownship": {
       "name": "Shelby Township",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1797674400000,
-          "temp": 18,
-          "snowfall": 0,
-          "snowAmount": "",
-          "shortForecast": "Partly Cloudy",
-          "detailedForecast": "Partly cloudy. Low around 18, with temperatures rising to around 21 overnight. West wind around 1 mph."
-        },
-        {
-          "name": "Saturday",
+          "name": "Today",
           "timestamp": 1797678000000,
           "temp": 34,
           "snowfall": 4,
@@ -23,7 +14,7 @@
           "detailedForecast": "Mostly cloudy. High near 34, with temperatures falling to around 32 in the afternoon. Southwest wind 0 to 10 mph, with gusts as high as 20 mph."
         },
         {
-          "name": "Saturday Night",
+          "name": "Tonight",
           "timestamp": 1797721200000,
           "temp": 29,
           "snowfall": 28,
@@ -38,7 +29,7 @@
           "snowfall": 10,
           "snowAmount": "",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy, with a high near 40. Southwest wind 8 to 13 mph, with gusts as high as 24 mph."
+          "detailedForecast": "Mostly cloudy. High near 40, with temperatures falling to around 38 in the afternoon. Southwest wind 8 to 13 mph, with gusts as high as 24 mph."
         },
         {
           "name": "Sunday Night",
@@ -56,7 +47,7 @@
           "snowfall": 0,
           "snowAmount": "",
           "shortForecast": "Mostly Sunny",
-          "detailedForecast": "Mostly sunny, with a high near 39."
+          "detailedForecast": "Mostly sunny, with a high near 39. West wind 2 to 7 mph."
         },
         {
           "name": "Monday Night",
@@ -129,6 +120,15 @@
           "snowAmount": "",
           "shortForecast": "Partly Sunny",
           "detailedForecast": "Partly sunny, with a high near 32."
+        },
+        {
+          "name": "Friday Night",
+          "timestamp": 1798239600000,
+          "temp": 24,
+          "snowfall": 4,
+          "snowAmount": "",
+          "shortForecast": "Mostly Cloudy",
+          "detailedForecast": "Mostly cloudy, with a low around 24."
         }
       ]
     },
@@ -136,17 +136,8 @@
       "name": "Nubs Nob",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1797674400000,
-          "temp": 20,
-          "snowfall": 1,
-          "snowAmount": "",
-          "shortForecast": "Cloudy",
-          "detailedForecast": "Cloudy, with a low around 20. Southeast wind around 5 mph."
-        },
-        {
-          "name": "Saturday",
-          "timestamp": 1797678000000,
+          "name": "Today",
+          "timestamp": 1797681600000,
           "temp": 35,
           "snowfall": 75,
           "snowAmount": "",
@@ -154,7 +145,7 @@
           "detailedForecast": "Snow showers after 10am. Cloudy. High near 35, with temperatures falling to around 29 in the afternoon. South wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. Little or no snow accumulation expected."
         },
         {
-          "name": "Saturday Night",
+          "name": "Tonight",
           "timestamp": 1797721200000,
           "temp": 31,
           "snowfall": 75,
@@ -169,7 +160,7 @@
           "snowfall": 63,
           "snowAmount": "New snow accumulation of less than half an inch possible",
           "shortForecast": "Snow Showers Likely",
-          "detailedForecast": "Snow showers likely between 7am and 10am, then rain and snow showers likely. Mostly cloudy, with a high near 38. Southwest wind 10 to 15 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible."
+          "detailedForecast": "Snow showers likely between 7am and 10am, then rain and snow showers likely. Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. Southwest wind 10 to 15 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible."
         },
         {
           "name": "Sunday Night",
@@ -187,7 +178,7 @@
           "snowfall": 1,
           "snowAmount": "",
           "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny, with a high near 34."
+          "detailedForecast": "Partly sunny, with a high near 34. West wind 5 to 15 mph."
         },
         {
           "name": "Monday Night",
@@ -260,6 +251,15 @@
           "snowAmount": "",
           "shortForecast": "Snow Showers Likely",
           "detailedForecast": "Snow showers likely. Mostly cloudy, with a high near 30."
+        },
+        {
+          "name": "Friday Night",
+          "timestamp": 1798239600000,
+          "temp": 24,
+          "snowfall": 45,
+          "snowAmount": "",
+          "shortForecast": "Chance Snow Showers",
+          "detailedForecast": "A chance of snow showers before 1am. Mostly cloudy, with a low around 24."
         }
       ]
     },
@@ -267,17 +267,8 @@
       "name": "Otsego Resort",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1797674400000,
-          "temp": 18,
-          "snowfall": 0,
-          "snowAmount": "",
-          "shortForecast": "Cloudy",
-          "detailedForecast": "Cloudy, with a low around 18. South wind around 0 mph."
-        },
-        {
-          "name": "Saturday",
-          "timestamp": 1797678000000,
+          "name": "Today",
+          "timestamp": 1797681600000,
           "temp": 31,
           "snowfall": 57,
           "snowAmount": "New snow accumulation of less than half an inch possible",
@@ -285,7 +276,7 @@
           "detailedForecast": "Snow showers likely after 10am. Cloudy. High near 31, with temperatures falling to around 27 in the afternoon. South wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible."
         },
         {
-          "name": "Saturday Night",
+          "name": "Tonight",
           "timestamp": 1797721200000,
           "temp": 28,
           "snowfall": 45,
@@ -300,7 +291,7 @@
           "snowfall": 48,
           "snowAmount": "New snow accumulation of around one inch possible",
           "shortForecast": "Chance Snow Showers",
-          "detailedForecast": "A chance of snow showers after 7am. Mostly cloudy, with a high near 35. Southwest wind 10 to 15 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible."
+          "detailedForecast": "A chance of snow showers after 7am. Mostly cloudy. High near 35, with temperatures falling to around 33 in the afternoon. Southwest wind 10 to 15 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible."
         },
         {
           "name": "Sunday Night",
@@ -318,7 +309,7 @@
           "snowfall": 1,
           "snowAmount": "",
           "shortForecast": "Partly Sunny",
-          "detailedForecast": "Partly sunny, with a high near 32."
+          "detailedForecast": "Partly sunny, with a high near 32. West wind 5 to 10 mph."
         },
         {
           "name": "Monday Night",
@@ -391,6 +382,15 @@
           "snowAmount": "",
           "shortForecast": "Chance Snow Showers",
           "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 26."
+        },
+        {
+          "name": "Friday Night",
+          "timestamp": 1798239600000,
+          "temp": 22,
+          "snowfall": 38,
+          "snowAmount": "",
+          "shortForecast": "Chance Snow Showers",
+          "detailedForecast": "A chance of snow showers before 1am. Mostly cloudy, with a low around 22."
         }
       ]
     }
@@ -407,16 +407,16 @@
   },
   "nordicConditions": {},
   "nubsNob": {
-    "date": "12/18/26",
-    "liftsOpen": "0",
+    "date": "12/19/26",
+    "liftsOpen": "1",
     "xcTrails": "Closed",
-    "nightSkiing": "N/A",
-    "comments": "We're opening the beginner area this weekend!\n\n\nThe Purple Chairlift and Big Time will be open:\n\nSaturday, December 19: noon to 4 p.m.\nSunday, December 20: 9 a.m. to 4 p.m.\n\n\nThe Purple Chairlift is free to ride.\n\n\nMore terrain Sunday? If snowmaking goes really well today and tonight, we may also open the Green Lift and Smooth Sailing on Sunday. We'll make that call tomorrow morning, so check back here.\n\n\nNub's Pub Trivia is this Sunday at 2 p.m. Bring a team of 2 to 4 players for ski- and snowboard-themed questions. The top 3 teams win Cool Cash gift cards. \n\n\nWe can't wait to welcome you back to the slopes. We update this page every morning by 8 a.m. with the latest on conditions and snowmaking. Thanks for skiing at Nub's Nob!",
+    "nightSkiing": "Delayed Opening",
+    "comments": "The Purple Lift opens at Noon today! Ski for free on Big Time until 4:00 p.m. today.\n\nThanks to the work of our Snow Crew we will open the Green Lift tomorrow at 9:00 a.m. and we plan to have at least Big Time, Easy Mile and Smooth Sailing open.\n\nThe soup of the day is Roasted Beef and Potato (aka Marty's Soup).\n\nMake it a great Opening Day at Nub's Nob!",
     "snowData": {
-      "daily": "0\"",
-      "threeDays": "3 days: 0\"",
-      "sevenDays": "7 days: 0\"",
-      "ytd": "YTD: 0\""
+      "daily": "Trace",
+      "threeDays": "3 days: 2\"",
+      "sevenDays": "7 days: 2\"",
+      "ytd": "YTD: 2\""
     }
   }
 }
