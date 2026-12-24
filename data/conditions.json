@@ -1,20 +1,11 @@
 {
-  "timestamp": "2026-12-24T10:00:24.665Z",
+  "timestamp": "2026-12-24T11:00:33.266Z",
   "weather": {
     "shelbyTownship": {
       "name": "Shelby Township",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1798106400000,
-          "temp": 32,
-          "snowfall": 21,
-          "snowAmount": "",
-          "shortForecast": "Slight Chance Rain Showers",
-          "detailedForecast": "A slight chance of rain showers. Mostly cloudy. Low around 32, with temperatures rising to around 44 overnight. South southwest wind around 20 mph, with gusts as high as 44 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible."
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "timestamp": 1798110000000,
           "temp": 35,
           "snowfall": 32,
@@ -23,7 +14,7 @@
           "detailedForecast": "Scattered snow showers. Mostly cloudy. High near 35, with temperatures falling to around 31 in the afternoon. Southwest wind 17 to 22 mph, with gusts as high as 45 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "timestamp": 1798153200000,
           "temp": 22,
           "snowfall": 32,
@@ -38,7 +29,7 @@
           "snowfall": 16,
           "snowAmount": "",
           "shortForecast": "Scattered Snow Showers",
-          "detailedForecast": "Scattered snow showers before 4pm. Mostly cloudy, with a high near 32. West southwest wind 16 to 21 mph, with gusts as high as 33 mph."
+          "detailedForecast": "Scattered snow showers before 4pm. Mostly cloudy. High near 32, with temperatures falling to around 30 in the afternoon. West southwest wind 16 to 21 mph, with gusts as high as 33 mph."
         },
         {
           "name": "Friday Night",
@@ -56,7 +47,7 @@
           "snowfall": 0,
           "snowAmount": "",
           "shortForecast": "Mostly Cloudy",
-          "detailedForecast": "Mostly cloudy, with a high near 44."
+          "detailedForecast": "Mostly cloudy, with a high near 44. Southwest wind 7 to 13 mph, with gusts as high as 26 mph."
         },
         {
           "name": "Saturday Night",
@@ -129,6 +120,15 @@
           "snowAmount": "",
           "shortForecast": "Mostly Sunny",
           "detailedForecast": "Mostly sunny, with a high near 34."
+        },
+        {
+          "name": "Wednesday Night",
+          "timestamp": 1798671600000,
+          "temp": 24,
+          "snowfall": 2,
+          "snowAmount": "",
+          "shortForecast": "Partly Cloudy",
+          "detailedForecast": "Partly cloudy, with a low around 24."
         }
       ]
     },
@@ -136,25 +136,16 @@
       "name": "Nubs Nob",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1798106400000,
-          "temp": 32,
-          "snowfall": 55,
-          "snowAmount": "",
-          "shortForecast": "Rain Showers Likely",
-          "detailedForecast": "Rain showers likely. Mostly cloudy. Low around 32, with temperatures rising to around 36 overnight. Southwest wind around 20 mph, with gusts as high as 30 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "timestamp": 1798110000000,
-          "temp": 32,
+          "temp": 33,
           "snowfall": 69,
           "snowAmount": "New snow accumulation of around one inch possible",
           "shortForecast": "Snow Showers Likely And Areas Of Blowing Snow",
-          "detailedForecast": "Rain and snow showers likely before 8am, then snow showers likely and areas of blowing snow. Mostly cloudy. High near 32, with temperatures falling to around 25 in the afternoon. Southwest wind 20 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible."
+          "detailedForecast": "Rain and snow showers likely before 8am, then snow showers likely and areas of blowing snow. Mostly cloudy. High near 33, with temperatures falling to around 25 in the afternoon. Southwest wind 20 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible."
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "timestamp": 1798153200000,
           "temp": 21,
           "snowfall": 95,
@@ -169,7 +160,7 @@
           "snowfall": 81,
           "snowAmount": "New snow accumulation of 3 to 5 inches possible",
           "shortForecast": "Snow Showers And Patchy Blowing Snow",
-          "detailedForecast": "Snow showers and patchy blowing snow. Mostly cloudy, with a high near 34. West wind 20 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 5 inches possible."
+          "detailedForecast": "Snow showers and patchy blowing snow. Mostly cloudy. High near 34, with temperatures falling to around 28 in the afternoon. West wind 20 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 5 inches possible."
         },
         {
           "name": "Friday Night",
@@ -187,7 +178,7 @@
           "snowfall": 2,
           "snowAmount": "",
           "shortForecast": "Patchy Blowing Snow then Partly Sunny",
-          "detailedForecast": "Patchy blowing snow before 8am. Partly sunny, with a high near 36. Little or no snow accumulation expected."
+          "detailedForecast": "Patchy blowing snow before 8am. Partly sunny, with a high near 36. West wind 15 to 20 mph, with gusts as high as 35 mph. Little or no snow accumulation expected."
         },
         {
           "name": "Saturday Night",
@@ -260,6 +251,15 @@
           "snowAmount": "",
           "shortForecast": "Slight Chance Snow Showers",
           "detailedForecast": "A slight chance of snow showers after 7am. Partly sunny, with a high near 28."
+        },
+        {
+          "name": "Wednesday Night",
+          "timestamp": 1798671600000,
+          "temp": 21,
+          "snowfall": 15,
+          "snowAmount": "",
+          "shortForecast": "Slight Chance Snow Showers",
+          "detailedForecast": "A slight chance of snow showers before 1am. Mostly cloudy, with a low around 21."
         }
       ]
     },
@@ -267,25 +267,16 @@
       "name": "Otsego Resort",
       "forecast": [
         {
-          "name": "Overnight",
-          "timestamp": 1798106400000,
-          "temp": 30,
-          "snowfall": 52,
-          "snowAmount": "",
-          "shortForecast": "Chance Rain Showers",
-          "detailedForecast": "A chance of rain showers. Mostly cloudy. Low around 30, with temperatures rising to around 35 overnight. Southwest wind around 20 mph, with gusts as high as 30 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "timestamp": 1798110000000,
-          "temp": 30,
+          "temp": 31,
           "snowfall": 52,
           "snowAmount": "New snow accumulation of less than one inch possible",
           "shortForecast": "Chance Rain And Snow Showers",
-          "detailedForecast": "A chance of rain and snow showers before 4pm, then a chance of snow showers and patchy blowing snow between 4pm and 5pm, then areas of blowing snow and a chance of snow showers. Mostly cloudy. High near 30, with temperatures falling to around 23 in the afternoon. Southwest wind 20 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible."
+          "detailedForecast": "A chance of rain and snow showers before 4pm, then a chance of snow showers and patchy blowing snow between 4pm and 5pm, then areas of blowing snow and a chance of snow showers. Mostly cloudy. High near 31, with temperatures falling to around 23 in the afternoon. Southwest wind around 25 mph, with gusts as high as 45 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible."
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "timestamp": 1798153200000,
           "temp": 17,
           "snowfall": 70,
@@ -300,7 +291,7 @@
           "snowfall": 73,
           "snowAmount": "New snow accumulation of 1 to 3 inches possible",
           "shortForecast": "Snow Showers Likely And Patchy Blowing Snow",
-          "detailedForecast": "Snow showers likely and patchy blowing snow. Mostly cloudy, with a high near 30. Southwest wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible."
+          "detailedForecast": "Snow showers likely and patchy blowing snow. Mostly cloudy. High near 30, with temperatures falling to around 24 in the afternoon. Southwest wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible."
         },
         {
           "name": "Friday Night",
@@ -318,7 +309,7 @@
           "snowfall": 1,
           "snowAmount": "",
           "shortForecast": "Patchy Blowing Snow then Partly Sunny",
-          "detailedForecast": "Patchy blowing snow before 7am. Partly sunny, with a high near 35."
+          "detailedForecast": "Patchy blowing snow before 7am. Partly sunny, with a high near 35. West wind 10 to 15 mph, with gusts as high as 30 mph."
         },
         {
           "name": "Saturday Night",
@@ -391,6 +382,15 @@
           "snowAmount": "",
           "shortForecast": "Slight Chance Snow Showers",
           "detailedForecast": "A slight chance of snow showers after 7am. Partly sunny, with a high near 26."
+        },
+        {
+          "name": "Wednesday Night",
+          "timestamp": 1798671600000,
+          "temp": 20,
+          "snowfall": 15,
+          "snowAmount": "",
+          "shortForecast": "Slight Chance Snow Showers",
+          "detailedForecast": "A slight chance of snow showers before 1am. Mostly cloudy, with a low around 20."
         }
       ]
     }
